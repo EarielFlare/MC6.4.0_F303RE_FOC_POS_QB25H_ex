@@ -1,0 +1,6 @@
+#
+#Thu Aug 07 10:49:51 MSK 2025
+selected.firmware_ver=1.11.5
+selected.toolchain=ST STM32CubeIDE
+selected.cubemx=6.15.0
+selected.driver=HAL - Hardware Abstraction Layer

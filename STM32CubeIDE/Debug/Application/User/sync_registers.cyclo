@@ -1,0 +1,5 @@
+C:/Users/STUser/.st_workbench/projects/MC6.4.0_F303RE_FOC_POS_QB25H_ex/Src/sync_registers.c:33:9:RI_SetRegisterGlobal	17
+C:/Users/STUser/.st_workbench/projects/MC6.4.0_F303RE_FOC_POS_QB25H_ex/Src/sync_registers.c:167:9:RI_SetRegisterMotor1	84
+C:/Users/STUser/.st_workbench/projects/MC6.4.0_F303RE_FOC_POS_QB25H_ex/Src/sync_registers.c:606:9:RI_GetRegisterGlobal	20
+C:/Users/STUser/.st_workbench/projects/MC6.4.0_F303RE_FOC_POS_QB25H_ex/Src/sync_registers.c:751:11:RI_GetRegisterMotor1	106
+C:/Users/STUser/.st_workbench/projects/MC6.4.0_F303RE_FOC_POS_QB25H_ex/Src/sync_registers.c:1328:9:RI_MovString	4
